@@ -100,3 +100,19 @@ import ServiceCore
     let clawReuse = try ToolAdapter.openclaw.plan(root: clawRoot, node: node, home: tmp, stateDir: existingState, port: 28789)
     #expect(clawReuse.env["OPENCLAW_GATEWAY_TOKEN"] == nil)
 }
+@Test func localizationSwitching() {
+    let saved = UserDefaults.standard.string(forKey: L10n.storageKey)
+    defer {
+        if let saved { UserDefaults.standard.set(saved, forKey: L10n.storageKey) }
+        else { UserDefaults.standard.removeObject(forKey: L10n.storageKey) }
+    }
+    L10n.preferred = .en
+    #expect(L10n.isEnglish)
+    #expect(L10n.t("设置", "Settings") == "Settings")
+    #expect(Phase.running.localizedTitle == "Running")
+
+    L10n.preferred = .zhHans
+    #expect(!L10n.isEnglish)
+    #expect(L10n.t("设置", "Settings") == "设置")
+    #expect(Phase.running.localizedTitle == "运行中")
+}

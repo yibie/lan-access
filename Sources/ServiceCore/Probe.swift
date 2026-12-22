@@ -19,22 +19,24 @@ public struct Endpoint: Equatable, Sendable {
 
 @MainActor public final class Probe: ObservableObject {
     @Published public private(set) var running = false
-    @Published public private(set) var result = "未检测"
-    @Published public private(set) var detail = "只检测 LAN Access 自身，不代表其他应用的权限。"
+    @Published public private(set) var succeeded = false
+    @Published public private(set) var result = L10n.t("未检测", "Not Checked")
+    @Published public private(set) var detail = L10n.t("只检测 LAN Access 自身，不代表其他应用的权限。", "Tests LAN Access itself only; does not represent other apps' permissions.")
     private var connection: NWConnection?
     private var timer: Task<Void,Never>?
     public init() {}
     public func cancel() {
         guard running else { return }
-        finish("已取消", "没有得出连接结论。")
+        finish(L10n.t("已取消", "Canceled"), L10n.t("没有得出连接结论。", "No connection result."), ok: false)
     }
-    private func finish(_ title: String, _ message: String) {
+    private func finish(_ title: String, _ message: String, ok: Bool) {
         timer?.cancel()
         timer = nil
         connection?.stateUpdateHandler = nil
         connection?.cancel()
         connection = nil
         running = false
+        succeeded = ok
         result = title
         detail = message
     }
@@ -44,22 +46,23 @@ public struct Endpoint: Equatable, Sendable {
         let c = NWConnection(host: .ipv4(ip), port: port, using: .tcp)
         connection = c
         running = true
-        result = "正在连接"
-        detail = "如出现系统提示，请选择是否允许访问本地网络。"
+        succeeded = false
+        result = L10n.t("正在连接", "Connecting")
+        detail = L10n.t("如出现系统提示，请选择是否允许访问本地网络。", "If macOS prompts for Local Network access, choose Allow or Don't Allow.")
         c.stateUpdateHandler = { [weak self, weak c] state in
             Task { @MainActor in
                 guard let self, let c, self.connection === c else { return }
                 switch state {
-                case .ready: self.finish("连接成功", "已建立并关闭 TCP 连接，未发送应用数据。")
+                case .ready: self.finish(L10n.t("连接成功", "Connected"), L10n.t("已建立并关闭 TCP 连接，未发送应用数据。", "TCP connection established and closed. No payload sent."), ok: true)
                 case .waiting(let e), .failed(let e):
                     if c.currentPath?.unsatisfiedReason == .localNetworkDenied {
-                        self.finish("本地网络受限", "系统返回 localNetworkDenied。若尚未选择，请完成授权后重试；否则检查“隐私与安全性”中的“本地网络”。")
+                        self.finish(L10n.t("本地网络受限", "Local Network Denied"), L10n.t("系统返回 localNetworkDenied。若尚未选择，请完成授权后重试；否则检查“隐私与安全性”中的“本地网络”。", "macOS returned localNetworkDenied. Finish the prompt and retry, or check Privacy & Security → Local Network."), ok: false)
                     } else if case .posix(.ECONNREFUSED) = e {
-                        self.finish("连接被拒绝", "请检查目标服务是否正在监听该端口。")
+                        self.finish(L10n.t("连接被拒绝", "Connection Refused"), L10n.t("请检查目标服务是否正在监听该端口。", "Check whether the target service is listening on that port."), ok: false)
                     } else if case .posix(.ETIMEDOUT) = e {
-                        self.finish("连接超时", "请检查设备、路由和防火墙。")
+                        self.finish(L10n.t("连接超时", "Timed Out"), L10n.t("请检查设备、路由和防火墙。", "Check host reachability, routing, and firewall."), ok: false)
                     } else {
-                        self.finish("连接未建立", "不能据此判定权限。"+String(describing:e))
+                        self.finish(L10n.t("连接未建立", "Not Connected"), L10n.t("不能据此判定权限。", "Cannot infer permission from this error. ") + String(describing: e), ok: false)
                     }
                 default: break
                 }
@@ -68,7 +71,7 @@ public struct Endpoint: Equatable, Sendable {
         c.start(queue:.main)
         timer = Task { [weak self] in
             do { try await Task.sleep(for:.seconds(8)) } catch { return }
-            self?.finish("连接超时", "未在 8 秒内建立连接，无法确认权限。")
+            self?.finish(L10n.t("连接超时", "Timed Out"), L10n.t("未在 8 秒内建立连接，无法确认权限。", "No connection within 8 seconds; permission unconfirmed."), ok: false)
         }
     }
 }
