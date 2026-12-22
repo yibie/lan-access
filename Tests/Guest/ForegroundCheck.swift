@@ -1,0 +1,35 @@
+import Foundation
+@main struct ForegroundCheck {
+    @MainActor static func main() async throws {
+        let root = URL(fileURLWithPath:"/Applications/LANAccess.app/Contents/Helpers")
+        let url = root.appendingPathComponent("LANForeground")
+        let config = try OfflineAdapter(executable:url,directory:FileManager.default.temporaryDirectory,name:" QA ")
+        precondition(config.name=="QA")
+        let clear = try config.preflight()
+        precondition(clear)
+        let a=Manager(executable:url), b=Manager(executable:url)
+        let builtin=Manager(executable:root.appendingPathComponent("LANWorker"))
+        builtin.start();a.start(config)
+        let id=a.instance
+        a.start(config)
+        try await Task.sleep(for:.seconds(1))
+        precondition(a.phase == .running && builtin.phase == .running && a.instance==id)
+        print("PASS concurrent readiness and idempotence")
+        let permitted=try config.preflight()
+        precondition(!permitted)
+        b.start(config)
+        try await Task.sleep(for:.seconds(1))
+        precondition(b.phase == .conflict && a.active)
+        print("PASS duplicate refused")
+        a.stop()
+        try await Task.sleep(for:.seconds(1))
+        precondition(a.phase == .stopped && builtin.active)
+        a.start(config)
+        try await Task.sleep(for:.seconds(1))
+        precondition(a.phase == .running && a.instance != id)
+        a.stop();builtin.stop()
+        try await Task.sleep(for:.seconds(1))
+        precondition(!a.active && !builtin.active)
+        print("PASS isolated stop, new session and joint shutdown")
+    }
+}

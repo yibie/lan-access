@@ -1,0 +1,29 @@
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+normal 778F3144-3F9E-4933-A307-1BA2AB5C3621
+1797844587.765143 host pid=977 parent=1 start
+1797844587.7675571 host pid=977 parent=1 localNetworkDenied
+1797844587.771158 child pid=979 parent=977 start
+1797844587.7769399 leaf pid=980 parent=979 start
+1797844587.7781858 child pid=979 parent=977 connected
+1797844587.782862 leaf pid=980 parent=979 connected
+1797844593.789174 child pid=979 parent=977 retry
+1797844593.789219 leaf pid=980 parent=979 retry
+1797844593.791985 child pid=979 parent=977 connected
+1797844593.829749 leaf pid=980 parent=979 connected
+1797844593.830256 leaf pid=980 parent=979 end
+1797844593.863076 child pid=979 parent=977 end
+1797844593.864654 host pid=977 parent=1 end
+--exit 0473F55E-CF70-4335-AF43-731911EA00A5
+1797844596.8614159 host pid=988 parent=1 start
+1797844596.864142 host pid=988 parent=1 localNetworkDenied
+1797844596.867418 host pid=988 parent=1 end
+1797844596.868084 child pid=990 parent=988 start
+1797844596.8728142 leaf pid=991 parent=990 start
+1797844596.873832 child pid=990 parent=988 connected
+1797844596.878783 leaf pid=991 parent=990 connected
+1797844602.879391 child pid=990 parent=1 retry
+1797844602.883895 child pid=990 parent=1 connected
+1797844602.884371 leaf pid=991 parent=990 retry
+1797844602.8866339 leaf pid=991 parent=990 connected
+1797844602.886924 leaf pid=991 parent=990 end
+1797844602.9553208 child pid=990 parent=1 end

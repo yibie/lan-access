@@ -1,0 +1,42 @@
+normal B03D6C70-C063-47D0-89AF-9DA4AA2BBDB8
+1797822373.0997062 host pid=810 parent=1 start
+1797822373.107452 child pid=814 parent=810 start
+1797822373.111934 child pid=814 parent=810 inconclusive: POSIXErrorCode(rawValue: 61): Connection refused
+1797822373.113884 leaf pid=815 parent=814 start
+1797822373.115629 leaf pid=815 parent=814 inconclusive: POSIXErrorCode(rawValue: 61): Connection refused
+1797822373.13715 host pid=810 parent=1 inconclusive: POSIXErrorCode(rawValue: 61): Connection refused
+1797822379.121725 leaf pid=815 parent=814 retry
+1797822379.121727 child pid=814 parent=810 retry
+1797822379.123862 leaf pid=815 parent=814 inconclusive: POSIXErrorCode(rawValue: 61): Connection refused
+1797822379.1238651 child pid=814 parent=810 inconclusive: POSIXErrorCode(rawValue: 61): Connection refused
+1797822379.124156 leaf pid=815 parent=814 end
+1797822379.193018 child pid=814 parent=810 end
+1797822379.194767 host pid=810 parent=1 end
+--exit B41FB0FF-5E3F-4293-864D-55255F6D1F57
+1797822387.267129 host pid=827 parent=1 start
+1797822387.273015 child pid=829 parent=827 start
+1797822387.2737498 host pid=827 parent=1 inconclusive: POSIXErrorCode(rawValue: 61): Connection refused
+1797822387.273943 host pid=827 parent=1 end
+1797822387.277061 child pid=829 parent=827 inconclusive: POSIXErrorCode(rawValue: 61): Connection refused
+1797822387.2794762 leaf pid=830 parent=829 start
+1797822387.281736 leaf pid=830 parent=829 inconclusive: POSIXErrorCode(rawValue: 61): Connection refused
+1797822393.282734 child pid=829 parent=1 retry
+1797822393.282734 leaf pid=830 parent=829 retry
+1797822393.284137 leaf pid=830 parent=829 inconclusive: POSIXErrorCode(rawValue: 61): Connection refused
+1797822393.284142 child pid=829 parent=1 inconclusive: POSIXErrorCode(rawValue: 61): Connection refused
+1797822393.284385 leaf pid=830 parent=829 end
+1797822393.347805 child pid=829 parent=1 end
+--vm A68A4699-0767-43B4-85B1-D6A28E9045BF
+1797822401.362874 host pid=882 parent=1 start
+1797822401.367659 child pid=884 parent=882 start
+1797822401.3691878 host pid=882 parent=1 inconclusive: POSIXErrorCode(rawValue: 61): Connection refused
+1797822401.372639 leaf pid=885 parent=884 start
+1797822401.373044 child pid=884 parent=882 inconclusive: POSIXErrorCode(rawValue: 61): Connection refused
+1797822401.376859 leaf pid=885 parent=884 inconclusive: POSIXErrorCode(rawValue: 61): Connection refused
+1797822407.381806 child pid=884 parent=882 retry
+1797822407.381806 leaf pid=885 parent=884 retry
+1797822407.3849192 child pid=884 parent=882 inconclusive: POSIXErrorCode(rawValue: 61): Connection refused
+1797822407.3849192 leaf pid=885 parent=884 inconclusive: POSIXErrorCode(rawValue: 61): Connection refused
+1797822407.385184 leaf pid=885 parent=884 end
+1797822407.45254 child pid=884 parent=882 end
+1797822407.453975 host pid=882 parent=1 end

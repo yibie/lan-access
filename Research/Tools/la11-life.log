@@ -1,0 +1,138 @@
+initial1 804 EHOSTUNREACH
+initial1 809 EHOSTUNREACH
+initial2 804 EHOSTUNREACH
+initial2 809 EHOSTUNREACH
+deny1 804 EHOSTUNREACH
+deny1 809 EHOSTUNREACH
+deny2 804 EHOSTUNREACH
+deny2 809 EHOSTUNREACH
+allow1 804 ack
+allow1 809 ack
+allow2 804 ack
+allow2 809 ack
+revoke1 809 EHOSTUNREACH
+revoke1 804 EHOSTUNREACH
+revoke2 804 EHOSTUNREACH
+revoke2 809 EHOSTUNREACH
+again1 809 ack
+again1 804 ack
+again2 804 ack
+again2 809 ack
+  PID  PPID COMM
+  795     1 /Applications/LANAccessLab.app/Contents/MacOS/LANAccessLab
+  803   795 /Users/admin/lab/patch/bin/node
+  804   795 /Users/admin/lab/patch/bin/node
+  809   807 Paseo Daemon
+COMMAND PID  USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+node    804 admin   55u  IPv6 0x3028db6fd53ac124      0t0  TCP [::1]:28789 (LISTEN)
+node    804 admin   56u  IPv4 0x68094c955e687b3f      0t0  TCP 127.0.0.1:28789 (LISTEN)
+node    809 admin   21u  IPv4 0xc4f9fd62ee0d4f74      0t0  TCP 127.0.0.1:26799 (LISTEN)
+host 795
+start paseo pid 803 home 17CF4F37-1551-4FB1-B3CD-3CE3648AB2C6
+start openclaw pid 804 home F74AF215-DEA6-4059-96DE-E489DB56A5DC
+health paseo true
+health openclaw true
+duplicate blocked
+stopped openclaw exit 0 listener false
+scoped stop 0
+stopped paseo exit 0 listener false
+finished
+host 1022
+port conflict paseo
+finished
+COMMAND  PID  USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+nc      1019 admin    3u  IPv4 0x68094c955e687b3f      0t0  TCP 127.0.0.1:26799 (LISTEN)
+Connection to 127.0.0.1 port 26799 [tcp/*] succeeded!
+host 1033
+port conflict openclaw
+finished
+COMMAND  PID  USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+nc      1030 admin    3u  IPv4 0x8ad4861feb9c4174      0t0  TCP 127.0.0.1:28789 (LISTEN)
+Connection to 127.0.0.1 port 28789 [tcp/*] succeeded!
+host 1044
+start paseo pid 1050 home DB03FD69-012B-4A77-82E7-9B662579C7BF
+start openclaw pid 1051 home 90DBC8C6-5062-4CA1-8050-D75E3C16E950
+health paseo true
+health openclaw true
+ 1044     1 /Applications/LANAccessLab.app/Contents/MacOS/LANAccessLab
+ 1050  1044 /Users/admin/lab/patch/bin/node
+ 1051  1044 /Users/admin/lab/patch/bin/node
+ 1053  1050 Paseo Supervisor
+ 1055  1053 Paseo Daemon
+ 1060  1051 /Users/admin/lab/patch/bin/node
+ 1066     1 /Users/admin/lab/patch/bin/node
+ 1107  1051 /Users/admin/lab/patch/bin/node
+ 1119  1051 /Users/admin/lab/patch/bin/node
+COMMAND  PID  USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+node    1051 admin   55u  IPv4 0xb44d59aa94086b0e      0t0  TCP 127.0.0.1:28789 (LISTEN)
+node    1051 admin   56u  IPv6 0xebaad1d5702b0329      0t0  TCP [::1]:28789 (LISTEN)
+node    1055 admin   21u  IPv4 0x6cf24965f0c78305      0t0  TCP 127.0.0.1:26799 (LISTEN)
+ 1050     1 /Users/admin/lab/patch/bin/node
+ 1051     1 /Users/admin/lab/patch/bin/node
+ 1053  1050 Paseo Supervisor
+ 1055  1053 Paseo Daemon
+ 1060  1051 /Users/admin/lab/patch/bin/node
+ 1066     1 /Users/admin/lab/patch/bin/node
+ 1107  1051 /Users/admin/lab/patch/bin/node
+ 1119  1051 /Users/admin/lab/patch/bin/node
+COMMAND  PID  USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+node    1051 admin   55u  IPv4 0xb44d59aa94086b0e      0t0  TCP 127.0.0.1:28789 (LISTEN)
+node    1051 admin   56u  IPv6 0xebaad1d5702b0329      0t0  TCP [::1]:28789 (LISTEN)
+node    1055 admin   21u  IPv4 0x6cf24965f0c78305      0t0  TCP 127.0.0.1:26799 (LISTEN)
+host 1170
+port conflict paseo
+finished
+stopped: /Users/admin/lab/DB03FD69-012B-4A77-82E7-9B662579C7BF/state
+owner 1227
+host 1229
+start paseo pid 1234 home B06FD051-6B58-49D3-B3EE-07776BCCD9FE
+start openclaw pid 1235 home C60C4361-551D-4794-B86E-FDEC5F5020C0
+health paseo true
+health openclaw true
+COMMAND  PID  USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+node    1235 admin   55u  IPv4 0xebaad1d5702b0329      0t0  TCP 127.0.0.1:28789 (LISTEN)
+node    1235 admin   56u  IPv6 0xa72131a7a8549124      0t0  TCP [::1]:28789 (LISTEN)
+node    1239 admin   21u  IPv4 0xc4f9fd62ee0d4f74      0t0  TCP 127.0.0.1:26799 (LISTEN)
+guard1 1239 ack
+guard1 1235 ack
+guard2 1239 ack
+guard2 1235 ack
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+guardoff1 1235 EHOSTUNREACH
+guardoff1 1239 EHOSTUNREACH
+guardoff2 1235 EHOSTUNREACH
+guardoff2 1239 EHOSTUNREACH
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+guardon1 1235 EHOSTUNREACH
+guardon1 1239 EHOSTUNREACH
+guardon2 1239 EHOSTUNREACH
+guardon2 1235 EHOSTUNREACH
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+settled1 1235 EHOSTUNREACH
+settled1 1239 EHOSTUNREACH
+settled2 1235 EHOSTUNREACH
+settled2 1239 EHOSTUNREACH
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+restored1 1239 ack
+restored1 1235 ack
+restored2 1239 ack
+restored2 1235 ack
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+ 1227     1 /Applications/LANAccessLab.app/Contents/MacOS/LANAccessLab
+ 1229  1227 /Applications/LANAccessLab.app/Contents/MacOS/LANAccessLab
+ 1234  1229 /Users/admin/lab/patch/bin/node
+ 1235  1229 /Users/admin/lab/patch/bin/node
+ 1237  1234 Paseo Supervisor
+ 1239  1237 Paseo Daemon
+ 1244  1235 /Users/admin/lab/patch/bin/node
+ 1250     1 /Users/admin/lab/patch/bin/node
+ 1304  1235 /Users/admin/lab/patch/bin/node
+health paseo true
+health openclaw true
+owner pipe closed
+stopped openclaw exit 0 listener false
+scoped stop 0
+stopped paseo exit 0 listener false
+finished
+no-processes
+no-listeners

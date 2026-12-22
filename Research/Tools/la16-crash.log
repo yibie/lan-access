@@ -1,0 +1,14 @@
+ready 71C4A53F-34B8-4778-8B55-57101B6B559E
+/Volumes/My Shared Files/QA/crash16.sh: line 16:  1176 Killed: 9               ./LANAccess.app/Contents/Helpers/ToolHost "$tool" "$id" supervise "$HOME/Runtime" < "$id" > "$id.log"
+./LANAccess.app/Contents/Helpers/ToolHost paseo 71C4A53F-34B8-4778-8B55-57101B6B559E supervise /Users/admin/Runtime
+paseo supervise clean
+ready 9EE0F270-BE38-4B0D-84F2-8B2D63A54F9F
+./LANAccess.app/Contents/Helpers/ToolHost openclaw 9EE0F270-BE38-4B0D-84F2-8B2D63A54F9F supervise /Users/admin/Runtime
+/Volumes/My Shared Files/QA/crash16.sh: line 16:  1259 Killed: 9               ./LANAccess.app/Contents/Helpers/ToolHost "$tool" "$id" supervise "$HOME/Runtime" < "$id" > "$id.log"
+openclaw supervise clean
+ready A79CC31A-8816-404E-AC95-FBCD32F4017A
+/Users/admin/lab/LANAccess.app/Contents/Helpers/ToolHost paseo A79CC31A-8816-404E-AC95-FBCD32F4017A custodian /Users/admin/Runtime
+paseo custodian clean
+ready 4E9D1D61-9766-485D-B768-AAD87EEA73D8
+/Users/admin/lab/LANAccess.app/Contents/Helpers/ToolHost openclaw 4E9D1D61-9766-485D-B768-AAD87EEA73D8 custodian /Users/admin/Runtime
+openclaw custodian clean

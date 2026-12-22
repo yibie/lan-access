@@ -1,0 +1,11 @@
+/Users/admin/lab/LANAccessLab.app/Contents/MacOS/LANAccessLab --guest --supervise --custodian
+host 753
+start paseo pid 760 home A1B492AD-3F17-456A-B38A-B43D8EE34783
+start openclaw pid 763 home 19D8D3CE-A559-42C4-B202-FE8ECDB8D82F
+health paseo true
+health openclaw true
+duplicate blocked
+763 EOF
+760 EOF
+uncertain ownership blocked
+clean

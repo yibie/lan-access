@@ -1,0 +1,29 @@
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+normal 5697F194-E1C7-4B82-AA6F-0A71AFF84B5A
+1797844617.147596 host pid=1026 parent=1 start
+1797844617.1494699 host pid=1026 parent=1 localNetworkDenied
+1797844617.153292 child pid=1028 parent=1026 start
+1797844617.158619 leaf pid=1029 parent=1028 start
+1797844617.158994 child pid=1028 parent=1026 connected
+1797844617.162564 leaf pid=1029 parent=1028 connected
+1797844623.1637921 child pid=1028 parent=1026 retry
+1797844623.1647959 child pid=1028 parent=1026 connected
+1797844623.168581 leaf pid=1029 parent=1028 retry
+1797844623.169394 leaf pid=1029 parent=1028 connected
+1797844623.1695008 leaf pid=1029 parent=1028 end
+1797844623.230263 child pid=1028 parent=1026 end
+1797844623.230999 host pid=1026 parent=1 end
+--exit 1D3C6472-1F5F-4C19-9177-9A016152D7E1
+1797844626.2459621 host pid=1045 parent=1 start
+1797844626.248503 host pid=1045 parent=1 localNetworkDenied
+1797844626.248615 host pid=1045 parent=1 end
+1797844626.251941 child pid=1047 parent=1045 start
+1797844626.25614 leaf pid=1048 parent=1047 start
+1797844626.2562962 child pid=1047 parent=1045 connected
+1797844626.263387 leaf pid=1048 parent=1047 connected
+1797844632.258313 child pid=1047 parent=1 retry
+1797844632.262796 child pid=1047 parent=1 connected
+1797844632.270241 leaf pid=1048 parent=1047 retry
+1797844632.272392 leaf pid=1048 parent=1047 connected
+1797844632.272722 leaf pid=1048 parent=1047 end
+1797844632.331428 child pid=1047 parent=1 end

@@ -1,0 +1,298 @@
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+v22.22.2
+Python 3.9.6
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+deny agent 790 1 localNetworkDenied
+deny agent 790 1 localNetworkDenied
+deny host 758 1 localNetworkDenied
+deny host 758 1 localNetworkDenied
+deny leaf 763 762 localNetworkDenied
+deny leaf 763 762 localNetworkDenied
+deny worker 762 758 localNetworkDenied
+deny worker 762 758 localNetworkDenied
+deny detach 772 1 65
+deny detach 772 1 65
+deny node 764 762 EHOSTUNREACH
+deny node 764 762 EHOSTUNREACH
+deny python 765 762 65
+deny python 765 762 65
+start shell 766 762 ok
+start shell 766 762 ok
+leaf.done
+worker.done
+  PID TTY           TIME CMD
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+deny agent 834 1 localNetworkDenied
+deny agent 834 1 localNetworkDenied
+deny host 836 1 localNetworkDenied
+deny host 836 1 localNetworkDenied
+deny leaf 839 838 localNetworkDenied
+deny leaf 839 838 localNetworkDenied
+deny worker 838 836 localNetworkDenied
+deny worker 838 836 localNetworkDenied
+deny detach 850 1 65
+deny detach 850 1 65
+deny node 840 838 EHOSTUNREACH
+deny node 840 838 EHOSTUNREACH
+deny python 841 838 65
+deny python 841 838 65
+deny shell 842 838 failed
+deny shell 842 838 failed
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+allow agent 834 1 localNetworkDenied
+allow agent 834 1 localNetworkDenied
+allow host 836 1 ok
+allow host 836 1 ok
+allow leaf 839 838 ok
+allow leaf 839 838 ok
+allow worker 838 836 ok
+allow worker 838 836 ok
+allow detach 850 1 ok
+allow detach 850 1 ok
+allow node 840 838 ok
+allow node 840 838 ok
+allow python 841 838 ok
+allow python 841 838 ok
+allow shell 842 838 ok
+allow shell 842 838 ok
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+revoke agent 834 1 localNetworkDenied
+revoke agent 834 1 localNetworkDenied
+revoke host 836 1 localNetworkDenied
+revoke host 836 1 localNetworkDenied
+revoke leaf 839 838 localNetworkDenied
+revoke leaf 839 838 localNetworkDenied
+revoke worker 838 836 localNetworkDenied
+revoke worker 838 836 localNetworkDenied
+revoke detach 850 1 65
+revoke detach 850 1 65
+revoke node 840 838 EHOSTUNREACH
+revoke node 840 838 EHOSTUNREACH
+revoke python 841 838 65
+revoke python 841 838 65
+revoke shell 842 838 failed
+revoke shell 842 838 failed
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+agentonly agent 834 1 ok
+agentonly agent 834 1 ok
+agentonly host 836 1 localNetworkDenied
+agentonly host 836 1 localNetworkDenied
+agentonly leaf 839 838 localNetworkDenied
+agentonly leaf 839 838 localNetworkDenied
+agentonly worker 838 836 localNetworkDenied
+agentonly worker 838 836 localNetworkDenied
+agentonly detach 850 1 65
+agentonly detach 850 1 65
+agentonly node 840 838 EHOSTUNREACH
+agentonly node 840 838 EHOSTUNREACH
+agentonly python 841 838 65
+agentonly python 841 838 65
+agentonly shell 842 838 failed
+agentonly shell 842 838 failed
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+both agent 834 1 ok
+both agent 834 1 ok
+both host 836 1 ok
+both host 836 1 ok
+both leaf 839 838 ok
+both leaf 839 838 ok
+both worker 838 836 ok
+both worker 838 836 ok
+both detach 850 1 ok
+both detach 850 1 ok
+both node 840 838 ok
+both node 840 838 ok
+both python 841 838 ok
+both python 841 838 ok
+both shell 842 838 ok
+both shell 842 838 ok
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+again agent 834 1 localNetworkDenied
+again agent 834 1 localNetworkDenied
+again host 836 1 ok
+again host 836 1 ok
+again leaf 839 838 ok
+again leaf 839 838 ok
+again worker 838 836 ok
+again worker 838 836 ok
+again detach 850 1 ok
+again detach 850 1 ok
+again node 840 838 ok
+again node 840 838 ok
+again python 841 838 ok
+again python 841 838 ok
+again shell 842 838 ok
+again shell 842 838 ok
+worker
+duplicate
+again host 836 1 ok
+again worker 838 836 ok
+again leaf 839 838 ok
+again node 840 838 ok
+again python 841 838 ok
+again shell 842 838 ok
+again detach 850 1 ok
+again agent 834 1 localNetworkDenied
+  834     1 /Users/admin/lan008/Helper --guest agent
+  836     1 /Applications/LANProbe.app/Contents/MacOS/LANProbe --guest
+  838   836 /Users/admin/lan008/Helper --guest worker
+  839   838 /Users/admin/lan008/Helper --guest leaf
+  840   838 /Users/admin/lan008/node /Users/admin/lan008/test.js
+  841   838 /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python -I /Users/admin/lan008/test.py python
+  842   838 /bin/bash /Users/admin/lan008/test.sh
+  850     1 /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python -I /Users/admin/lan008/test.py detach
+guest crash worker.log 838
+again host 836 1 ok
+again worker 838 836 ok
+again leaf 839 838 ok
+again node 840 838 ok
+again python 841 838 ok
+again shell 842 838 ok
+again detach 850 1 ok
+again agent 834 1 localNetworkDenied
+  834     1 /Users/admin/lan008/Helper --guest agent
+  850     1 /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python -I /Users/admin/lan008/test.py detach
+host
+start host 1686 1 ok
+start worker 1688 1686 ok
+start leaf 1689 1688 ok
+start node 1690 1688 ok
+start python 1691 1688 None
+start shell 1692 1688 ok
+start detach 1698 1 ok
+tail: agent.log: No such file or directory
+normal
+start host 1686 1 ok
+start worker 1688 1686 ok
+start leaf 1689 1688 ok
+tail: node.out: No such file or directory
+Helper
+control.plist
+host.log
+initial
+leaf.log
+lock
+node
+normal-before
+phase
+test.js
+test.py
+test.sh
+worker
+worker.log
+# Foreground watcher holds stdin. A short-lived sample loop exits on watcher loss.
+parent=$$
+(
+ for ((i=0;i<600;i++));do
+  kill -0 "$parent" 2>/dev/null || exit 0
+  s=$(cat /Users/admin/lan008/phase)
+  if nc -G 2 -z 10.77.0.2 41882 2>/dev/null;then r=ok;else r=failed;fi
+  echo "$s shell $parent $PPID $r"
+  sleep 1
+ done
+) &
+read line || exit 0
+  PID COMM
+ 1686 /Applications/LANProbe.app/Contents/MacOS/LANProbe
+ 1688 /Users/admin/lan008/Helper
+ 1692 /bin/bash
+start host 1686 1 ok
+start host 1686 1 ok
+leaf.done
+worker.done
+  PID COMM
+final-host
+Boot-out failed: 3: No such process
+start host 1895 1 ok
+start worker 1897 1895 ok
+start leaf 1898 1897 other
+start node 1899 1897 ok
+start python 1900 1897 ok
+start shell 1901 1897 ok
+start detach 1907 1 ok
+ 1895     1 /Applications/LANProbe.app/Contents/MacOS/LANProbe --guest
+ 1897  1895 /Users/admin/lan008/Helper --guest worker
+ 1898  1897 /Users/admin/lan008/Helper --guest leaf
+ 1899  1897 /Users/admin/lan008/node /Users/admin/lan008/test.js
+ 1900  1897 /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python -I /Users/admin/lan008/test.py python
+ 1901  1897 /bin/bash /Users/admin/lan008/test.sh
+ 1903  1901 /bin/bash /Users/admin/lan008/test.sh
+ 1907     1 /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python -I /Users/admin/lan008/test.py detach
+guest crash host.log 1895
+start host 1895 1 ok
+start worker 1897 1 ok
+start leaf 1898 1897 other
+start node 1899 1897 ok
+start python 1900 1897 ok
+start shell 1901 1897 ok
+start detach 1907 1 ok
+ 1907     1 /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python -I /Users/admin/lan008/test.py detach
+leaf.done
+worker.done
+final-normal
+start host 1957 1 ok
+start worker 1959 1957 ok
+start leaf 1960 1959 ok
+start node 1961 1959 ok
+start python 1962 1959 ok
+start shell 1963 1959 ok
+start detach 1968 1 ok
+ 1957     1 /Applications/LANProbe.app/Contents/MacOS/LANProbe --guest
+ 1959  1957 /Users/admin/lan008/Helper --guest worker
+ 1960  1959 /Users/admin/lan008/Helper --guest leaf
+ 1961  1959 /Users/admin/lan008/node /Users/admin/lan008/test.js
+ 1962  1959 /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python -I /Users/admin/lan008/test.py python
+ 1963  1959 /bin/bash /Users/admin/lan008/test.sh
+ 1965  1963 /bin/bash /Users/admin/lan008/test.sh
+ 1968     1 /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python -I /Users/admin/lan008/test.py detach
+start host 1957 1 ok
+stop worker 1959 1957 ok
+stop leaf 1960 1959 ok
+start node 1961 1959 ok
+start python 1962 1959 None
+stop shell 1963 1959 ok
+stop detach 1968 1 ok
+ 1968     1 /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python -I /Users/admin/lan008/test.py detach
+leaf.done
+worker.done
+final-slow
+start host 2018 1 ok
+start worker 2020 2018 ok
+start leaf 2021 2020 ok
+start node 2022 2020 ok
+start python 2023 2020 ok
+start shell 2024 2020 ok
+start detach 2030 1 ok
+ 2018     1 /Applications/LANProbe.app/Contents/MacOS/LANProbe --guest
+ 2020  2018 /Users/admin/lan008/Helper --guest worker
+ 2021  2020 /Users/admin/lan008/Helper --guest leaf
+ 2022  2020 /Users/admin/lan008/node /Users/admin/lan008/test.js
+ 2023  2020 /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python -I /Users/admin/lan008/test.py python
+ 2024  2020 /bin/bash /Users/admin/lan008/test.sh
+ 2026  2024 /bin/bash /Users/admin/lan008/test.sh
+ 2030     1 /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python -I /Users/admin/lan008/test.py detach
+quit cancelled
+start host 2018 1 ok
+stop worker 2020 2018 ok
+stop leaf 2021 2020 ok
+start node 2022 2020 ok
+stop python 2023 2020 ok
+stop shell 2024 2020 ok
+stop detach 2030 1 ok
+ 2018     1 /Applications/LANProbe.app/Contents/MacOS/LANProbe --guest
+ 2020  2018 /Users/admin/lan008/Helper --guest worker
+ 2021  2020 /Users/admin/lan008/Helper --guest leaf
+ 2030     1 /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python -I /Users/admin/lan008/test.py detach
+start host 2018 1 ok
+stop worker 2020 2018 ok
+stop leaf 2021 2020 ok
+start node 2022 2020 ok
+stop python 2023 2020 ok
+stop shell 2024 2020 ok
+stop detach 2030 1 ok
+ 2030     1 /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python -I /Users/admin/lan008/test.py detach
+leaf.done
+worker.done

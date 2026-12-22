@@ -1,0 +1,17 @@
+allow1 804
+allow1 809
+allow2 804
+allow2 809
+again1 809
+again1 804
+again2 804
+again2 809
+guard1 1239
+guard1 1235
+guard2 1239
+guard2 1235
+restored1 1239
+restored1 1235
+restored2 1239
+restored2 1235
+Error: unavailable (14): Transport became inactive

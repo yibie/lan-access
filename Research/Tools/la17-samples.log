@@ -1,0 +1,7 @@
+first1 839 EHOSTUNREACH
+allow1 839 ack
+off1 839 EHOSTUNREACH
+again1 839 ack
+allow2 966 ack
+off2 966 EHOSTUNREACH
+again2 966 ack

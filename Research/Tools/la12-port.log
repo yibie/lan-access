@@ -1,0 +1,10 @@
+host 1005
+port conflict paseo
+finished
+COMMAND  PID  USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+nc      1003 admin    3u  IPv4 0x6d650c6088126bde      0t0  TCP 127.0.0.1:26799 (LISTEN)
+host 1013
+port conflict openclaw
+finished
+COMMAND  PID  USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+nc      1011 admin    3u  IPv4 0x75267fd3cea7d4c2      0t0  TCP 127.0.0.1:28789 (LISTEN)

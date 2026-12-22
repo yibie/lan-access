@@ -1,0 +1,10 @@
+closing
+host 737
+start paseo pid 851 home EA322D43-C2BC-460A-8A28-3CFB6739D0D7
+start openclaw pid 865 home 90F989AC-1EB1-4CB9-934C-C48D54767FB0
+stopped openclaw exit 15 listener false
+scoped stop 0
+stopped paseo exit -1 listener true
+finished
+COMMAND PID  USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+node    873 admin   21u  IPv4 0xc682d8e0d7c14867      0t0  TCP 127.0.0.1:26799 (LISTEN)

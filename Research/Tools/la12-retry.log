@@ -1,0 +1,9 @@
+closing
+host 950
+start paseo pid 963 home 96B947BB-1E14-4ED8-9155-2C9122DD0A27
+start openclaw pid 970 home 64F68BE2-4B8A-4874-82E6-EC1415CEADB4
+stopped openclaw exit 15 listener false
+scoped stop 0
+stopped paseo exit 1 listener false
+finished
+clean

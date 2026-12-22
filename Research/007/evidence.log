@@ -1,0 +1,42 @@
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+deny host 774 1 localNetworkDenied
+deny host 774 1 localNetworkDenied
+deny leaf 779 778 localNetworkDenied
+deny leaf 779 778 localNetworkDenied
+deny worker 778 774 localNetworkDenied
+deny worker 778 774 localNetworkDenied
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+allow host 774 1 ok
+allow host 774 1 ok
+allow leaf 779 778 ok
+allow leaf 779 778 ok
+allow worker 778 774 ok
+allow worker 778 774 ok
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+revoke host 774 1 localNetworkDenied
+revoke host 774 1 localNetworkDenied
+revoke leaf 779 778 localNetworkDenied
+revoke leaf 779 778 localNetworkDenied
+revoke worker 778 774 localNetworkDenied
+revoke worker 778 774 localNetworkDenied
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+again host 774 1 ok
+again host 774 1 ok
+again leaf 779 778 ok
+again leaf 779 778 ok
+again worker 778 774 ok
+again worker 778 774 ok
+leaf.done EOF
+worker.done EOF
+  PID TTY           TIME CMD
+clean
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+start host 865 1 ok
+start host 865 1 ok
+start leaf 868 867 ok
+start leaf 868 867 ok
+start worker 867 865 ok
+start worker 867 865 ok
+leaf.done EOF
+worker.done EOF
+crash-clean

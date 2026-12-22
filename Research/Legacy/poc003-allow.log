@@ -1,0 +1,29 @@
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+normal 39671B4B-9C1B-42B1-9118-D5AB10FF8623
+1797844553.363443 host pid=951 parent=1 start
+1797844553.368804 child pid=953 parent=951 start
+1797844553.3775182 host pid=951 parent=1 connected
+1797844553.3786922 leaf pid=954 parent=953 start
+1797844553.379936 child pid=953 parent=951 connected
+1797844553.38315 leaf pid=954 parent=953 connected
+1797844559.390829 child pid=953 parent=951 retry
+1797844559.392044 leaf pid=954 parent=953 retry
+1797844559.394239 child pid=953 parent=951 connected
+1797844559.4268188 leaf pid=954 parent=953 connected
+1797844559.4274058 leaf pid=954 parent=953 end
+1797844559.46083 child pid=953 parent=951 end
+1797844559.46249 host pid=951 parent=1 end
+--exit 88D927AB-532E-4BF0-88AC-DEE141F89507
+1797844562.487921 host pid=962 parent=1 start
+1797844562.495391 child pid=964 parent=962 start
+1797844562.496485 host pid=962 parent=1 connected
+1797844562.4966412 host pid=962 parent=1 end
+1797844562.5003362 child pid=964 parent=962 connected
+1797844562.5004702 leaf pid=965 parent=964 start
+1797844562.504819 leaf pid=965 parent=964 connected
+1797844568.506748 child pid=964 parent=1 retry
+1797844568.506758 leaf pid=965 parent=964 retry
+1797844568.5118861 child pid=964 parent=1 connected
+1797844568.549572 leaf pid=965 parent=964 connected
+1797844568.5504122 leaf pid=965 parent=964 end
+1797844568.583286 child pid=964 parent=1 end

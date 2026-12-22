@@ -1,0 +1,18 @@
+grep -q session saved
+run13: line 20:  1426 Killed: 9               "$exe" --guest --supervise < owner
+host 1429
+start paseo pid 1436 home C1F3DD37-DA20-4675-B9FF-D8726CE86462
+start openclaw pid 1442 home A945AAC9-407D-4C46-B335-507586EAD200
+health paseo true
+health openclaw true
+duplicate blocked
+owner pipe closed
+stopped openclaw exit 0 listener false
+scoped stop 0
+stopped paseo exit 0 listener false
+finished
+cleaned
+stale blocked, unrelated process alive
+foreign blocked, unrelated process alive
+corrupt blocked, unrelated process alive
+identity roundtrip, session mismatch and exited child passed

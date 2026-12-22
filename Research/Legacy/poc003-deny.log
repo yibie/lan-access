@@ -1,0 +1,33 @@
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+normal E404CC3F-08CF-4BAB-B8F1-CC31C88D4C24
+1797844470.505443 host pid=901 parent=1 start
+1797844470.509028 host pid=901 parent=1 localNetworkDenied
+1797844470.5148811 child pid=903 parent=901 start
+1797844470.5200582 child pid=903 parent=901 localNetworkDenied
+1797844470.521486 child pid=903 parent=901 localNetworkDenied
+1797844470.523871 leaf pid=904 parent=903 start
+1797844470.526834 leaf pid=904 parent=903 localNetworkDenied
+1797844470.52755 leaf pid=904 parent=903 localNetworkDenied
+1797844476.5281801 child pid=903 parent=901 retry
+1797844476.530448 child pid=903 parent=901 localNetworkDenied
+1797844476.5309591 leaf pid=904 parent=903 retry
+1797844476.531896 leaf pid=904 parent=903 localNetworkDenied
+1797844476.532387 leaf pid=904 parent=903 end
+1797844476.603637 child pid=903 parent=901 end
+1797844476.60548 host pid=901 parent=1 end
+--exit 61488883-6552-4D0D-84B8-9F5F1D912EDE
+1797844479.623139 host pid=912 parent=1 start
+1797844479.6259742 host pid=912 parent=1 localNetworkDenied
+1797844479.626089 host pid=912 parent=1 end
+1797844479.6296039 child pid=914 parent=912 start
+1797844479.632804 child pid=914 parent=912 localNetworkDenied
+1797844479.633851 child pid=914 parent=912 localNetworkDenied
+1797844479.634722 leaf pid=915 parent=914 start
+1797844479.637074 leaf pid=915 parent=914 localNetworkDenied
+1797844479.637758 leaf pid=915 parent=914 localNetworkDenied
+1797844485.641274 child pid=914 parent=1 retry
+1797844485.643556 child pid=914 parent=1 localNetworkDenied
+1797844485.6438088 leaf pid=915 parent=914 retry
+1797844485.644808 leaf pid=915 parent=914 localNetworkDenied
+1797844485.645366 leaf pid=915 parent=914 end
+1797844485.7146668 child pid=914 parent=1 end

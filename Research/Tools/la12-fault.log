@@ -1,0 +1,23 @@
+host 778
+start paseo pid 787 home D20E68AD-AEDA-4D60-B04B-7B71B452A7B8
+start openclaw pid 790 home 29D5D6B6-F8C3-43AD-8942-677CB45F7C35
+health paseo true
+health openclaw true
+stopped openclaw exit 0 listener false
+scoped stop 0
+stopped paseo exit 0 listener false
+finished
+duplicate blocked
+/Volumes/My Shared Files/QA/fault12.sh: line 28:   941 Killed: 9               "$exe" --guest --supervise < "$1"
+uncertain ownership blocked
+host 941
+start paseo pid 950 home 8839216A-13B4-408F-899B-696E82D65F1B
+start openclaw pid 954 home 1CBE3017-2A49-403B-9E1C-37DAFF3BDBE3
+health paseo true
+health openclaw true
+duplicate blocked
+uncertain ownership blocked
+COMMAND PID  USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+node    954 admin   55u  IPv4 0x404b15c3be1cef98      0t0  TCP 127.0.0.1:28789 (LISTEN)
+node    954 admin   56u  IPv6 0xa57b80466c1a223b      0t0  TCP [::1]:28789 (LISTEN)
+node    957 admin   21u  IPv4 0x1f5d0eed7f960e7c      0t0  TCP 127.0.0.1:26799 (LISTEN)

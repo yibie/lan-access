@@ -1,0 +1,134 @@
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+f9d93f2bffd23d86fd1f68fe21745b853abb9efa45e8d00db5e748b547830217  LANProbe.app/Contents/MacOS/LANProbe
+fa07e9bb7d549c4da36f778f70bfeffd40432d5d4877f4793fd9b1b819c92999  LANProbe.app/Contents/Helpers/Probe
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+host D6E10D33-28CE-4BD3-8194-68275FB933A7
+lNetworkDenied
+1797844926.32323 host pid=770 parent=1 start
+1797844926.324126 host pid=770 parent=1 attempt
+1797844926.3694701 host pid=770 parent=1 localNetworkDenied
+1797844926.369663 host pid=770 parent=1 end
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+host 85847AD6-0FBA-486B-9EB6-BDE25AD774DC
+1797844986.761335 host pid=804 parent=1 start
+1797844986.762027 host pid=804 parent=1 attempt
+1797844986.790182 host pid=804 parent=1 connected
+1797844986.790381 host pid=804 parent=1 end
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+child 2C7592AF-D901-45F7-B4EB-B878D5B8F5B1
+1797844992.0471249 host pid=819 parent=1 start
+1797844992.053348 child pid=821 parent=819 start
+1797844992.053972 child pid=821 parent=819 attempt
+1797844992.0577102 child pid=821 parent=819 connected
+1797844992.05786 child pid=821 parent=819 end
+1797844992.058522 host pid=819 parent=1 end
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+leaf D67078BA-8D04-4088-A6B8-EF7671746610
+1797845009.3814101 host pid=832 parent=1 start
+1797845009.387658 child pid=834 parent=832 start
+1797845009.3920321 leaf pid=835 parent=834 start
+1797845009.392511 leaf pid=835 parent=834 attempt
+1797845009.3962111 leaf pid=835 parent=834 connected
+1797845009.396344 leaf pid=835 parent=834 end
+1797845009.4519858 child pid=834 parent=832 end
+1797845009.453127 host pid=832 parent=1 end
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+orphan 97E4C1D8-E8C8-4296-856B-10BE3EF0E9C1
+1797845014.678612 host pid=846 parent=1 start
+1797845014.6807761 host pid=846 parent=1 end
+1797845014.685005 child pid=848 parent=846 start
+1797845014.6905289 leaf pid=849 parent=848 start
+1797845016.6989741 leaf pid=849 parent=848 attempt
+1797845016.705124 leaf pid=849 parent=848 connected
+1797845016.70534 leaf pid=849 parent=848 end
+1797845016.727891 child pid=848 parent=1 end
+off
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+host C2BBDF6A-D522-417F-A8A3-D1A5AB0B6A9D
+1797845128.65047 host pid=899 parent=1 start
+1797845128.650856 host pid=899 parent=1 attempt
+1797845128.651833 host pid=899 parent=1 localNetworkDenied
+1797845128.6519408 host pid=899 parent=1 end
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+child 7E8026C5-8BE4-46CC-8A3F-D546ABBA6756
+1797845133.962936 host pid=911 parent=1 start
+1797845133.968585 child pid=913 parent=911 start
+1797845133.969149 child pid=913 parent=911 attempt
+1797845133.971075 child pid=913 parent=911 localNetworkDenied
+1797845133.971627 child pid=913 parent=911 end
+1797845133.972271 host pid=911 parent=1 end
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+leaf 7A303488-7F86-4316-BB29-8324E647FACF
+1797845139.294086 host pid=924 parent=1 start
+1797845139.299063 child pid=926 parent=924 start
+1797845139.305171 leaf pid=927 parent=926 start
+1797845139.305835 leaf pid=927 parent=926 attempt
+1797845139.30777 leaf pid=927 parent=926 localNetworkDenied
+1797845139.307899 leaf pid=927 parent=926 end
+1797845139.367196 child pid=926 parent=924 end
+1797845139.368221 host pid=924 parent=1 end
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+orphan CDE23F6C-192A-4B53-B0C8-E95319934425
+1797845144.57179 host pid=938 parent=1 start
+1797845144.573535 host pid=938 parent=1 end
+1797845144.576808 child pid=940 parent=938 start
+1797845144.582547 leaf pid=941 parent=940 start
+1797845146.590168 leaf pid=941 parent=940 attempt
+1797845146.598868 leaf pid=941 parent=940 localNetworkDenied
+1797845146.599287 leaf pid=941 parent=940 end
+1797845146.649344 child pid=940 parent=1 end
+again
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+host 22011277-5E18-4AF7-92DA-06E9525F6A1D
+1797845181.992155 host pid=952 parent=1 start
+1797845181.99262 host pid=952 parent=1 attempt
+1797845181.998464 host pid=952 parent=1 connected
+1797845181.998796 host pid=952 parent=1 end
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+child A319C07F-50ED-48F5-A40D-1BD9F51B0F11
+1797845187.284004 host pid=964 parent=1 start
+1797845187.2902331 child pid=966 parent=964 start
+1797845187.291051 child pid=966 parent=964 attempt
+1797845187.294732 child pid=966 parent=964 connected
+1797845187.294841 child pid=966 parent=964 end
+1797845187.295586 host pid=964 parent=1 end
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+leaf 0C18384F-99BA-4144-952D-05BE59AC5204
+1797845192.6166391 host pid=977 parent=1 start
+1797845192.6222348 child pid=979 parent=977 start
+1797845192.627651 leaf pid=980 parent=979 start
+1797845192.628111 leaf pid=980 parent=979 attempt
+1797845192.632402 leaf pid=980 parent=979 connected
+1797845192.63258 leaf pid=980 parent=979 end
+1797845192.691828 child pid=979 parent=977 end
+1797845192.692797 host pid=977 parent=1 end
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+orphan 2F138C47-D7BF-4015-A3DE-61CB007ADCCA
+1797845197.9431992 host pid=1019 parent=1 start
+1797845197.9451718 host pid=1019 parent=1 end
+1797845197.949086 child pid=1021 parent=1019 start
+1797845197.959146 leaf pid=1022 parent=1021 start
+1797845199.963491 leaf pid=1022 parent=1021 attempt
+1797845199.967351 leaf pid=1022 parent=1021 connected
+1797845199.967468 leaf pid=1022 parent=1021 end
+1797845200.027847 child pid=1021 parent=1 end
+1797845210.172464 host pid=1040 parent=1 start
+1797845210.173338 host pid=1040 parent=1 attempt
+1797845210.177166 child pid=1042 parent=1040 start
+1797845210.17831 child pid=1042 parent=1040 attempt
+1797845210.179222 host pid=1040 parent=1 connected
+1797845210.181992 leaf pid=1043 parent=1042 start
+1797845210.182469 child pid=1042 parent=1040 connected
+1797845210.182595 leaf pid=1043 parent=1042 attempt
+1797845210.1865149 leaf pid=1043 parent=1042 connected
+1797845216.189435 child pid=1042 parent=1040 retry
+1797845216.1905189 child pid=1042 parent=1040 connected
+1797845216.191854 leaf pid=1043 parent=1042 retry
+1797845216.1924381 leaf pid=1043 parent=1042 connected
+1797845216.192522 leaf pid=1043 parent=1042 end
+1797845216.258092 child pid=1042 parent=1040 end
+1797845216.258987 host pid=1040 parent=1 end
+f9d93f2bffd23d86fd1f68fe21745b853abb9efa45e8d00db5e748b547830217  LANProbe.app/Contents/MacOS/LANProbe
+fa07e9bb7d549c4da36f778f70bfeffd40432d5d4877f4793fd9b1b819c92999  LANProbe.app/Contents/Helpers/Probe

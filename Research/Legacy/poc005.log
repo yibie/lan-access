@@ -1,0 +1,128 @@
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+==> Helper.log <==
+start swift 798 777 ok
+start swift 798 777 ok
+
+==> host.log <==
+start host 777 ok
+start host 777 ok
+
+==> node.log <==
+start node 799 777 ok
+start node 799 777 ok
+
+==> python3.log <==
+start python 800 777 ok
+start python 800 777 ok
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+==> Helper.log <==
+off swift 798 777 localNetworkDenied
+off swift 798 777 localNetworkDenied
+
+==> host.log <==
+off host 777 localNetworkDenied
+off host 777 localNetworkDenied
+
+==> node.log <==
+off node 799 777 EHOSTUNREACH
+off node 799 777 EHOSTUNREACH
+
+==> python3.log <==
+off python 800 777 65
+off python 800 777 65
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+==> Helper.log <==
+on swift 798 777 ok
+on swift 798 777 ok
+
+==> host.log <==
+on host 777 ok
+on host 777 ok
+
+==> node.log <==
+on node 799 777 ok
+on node 799 777 ok
+
+==> python3.log <==
+on python 800 777 ok
+on python 800 777 ok
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+==> Helper.log <==
+exit swift 798 1 ok
+exit swift 798 1 ok
+
+==> host.log <==
+on host 777 ok
+on host 777 ok
+
+==> node.log <==
+exit node 799 1 ok
+exit node 799 1 ok
+
+==> python3.log <==
+exit python 800 1 ok
+exit python 800 1 ok
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+==> Helper.log <==
+restart swift 798 1 ok
+restart swift 798 1 ok
+
+==> host.log <==
+restart host 853 ok
+restart host 853 ok
+
+==> node.log <==
+restart node 799 1 ok
+restart node 799 1 ok
+
+==> python3.log <==
+restart python 800 1 ok
+restart python 800 1 ok
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+==> Helper.log <==
+off2 swift 798 1 localNetworkDenied
+off2 swift 798 1 localNetworkDenied
+
+==> host.log <==
+off2 host 853 localNetworkDenied
+off2 host 853 localNetworkDenied
+
+==> node.log <==
+off2 node 799 1 EHOSTUNREACH
+off2 node 799 1 EHOSTUNREACH
+
+==> python3.log <==
+off2 python 800 1 ok
+off2 python 800 1 ok
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+==> Helper.log <==
+hold swift 798 1 localNetworkDenied
+hold swift 798 1 localNetworkDenied
+
+==> host.log <==
+hold host 853 localNetworkDenied
+hold host 853 localNetworkDenied
+
+==> node.log <==
+hold node 799 1 EHOSTUNREACH
+hold node 799 1 EHOSTUNREACH
+
+==> python3.log <==
+hold python 800 1 ok
+hold python 800 1 ok
+Connection to 10.77.0.2 port 41882 [tcp/*] succeeded!
+==> Helper.log <==
+on2 swift 798 1 ok
+on2 swift 798 1 ok
+
+==> host.log <==
+on2 host 853 ok
+on2 host 853 ok
+
+==> node.log <==
+on2 node 799 1 ok
+on2 node 799 1 ok
+
+==> python3.log <==
+on2 python 800 1 ok
+on2 python 800 1 ok
